@@ -1,31 +1,15 @@
 {
   "repository": "shivampimple29/Intelligent-Data-System-sem5",
   "defaultBranch": "main",
-  "updatedAtUTC": "2026-12-06T10:50:07.658264+00:00",
-  "updatedAtIST": "2026-12-06 16:20:07 IST",
+  "updatedAtUTC": "2026-12-07T08:15:27.604621+00:00",
+  "updatedAtIST": "2026-12-07 13:45:27 IST",
   "trafficStatus": "success",
   "trafficMetrics": {
     "availableDaysCount": 5,
     "isWindowComplete": true,
-    "windowStartDate": "2026-11-30",
-    "windowEndDate": "2026-12-04",
+    "windowStartDate": "2026-12-02",
+    "windowEndDate": "2026-12-06",
     "last5DaysRecords": [
-      {
-        "date": "2026-11-30",
-        "clones": 14,
-        "uniqueCloners": 11,
-        "views": 45,
-        "uniqueVisitors": 3,
-        "status": "Recorded"
-      },
-      {
-        "date": "2026-12-01",
-        "clones": 19,
-        "uniqueCloners": 14,
-        "views": 2,
-        "uniqueVisitors": 1,
-        "status": "Recorded"
-      },
       {
         "date": "2026-12-02",
         "clones": 27,
@@ -49,33 +33,49 @@
         "views": 0,
         "uniqueVisitors": 0,
         "status": "Recorded"
+      },
+      {
+        "date": "2026-12-05",
+        "clones": 31,
+        "uniqueCloners": 17,
+        "views": 0,
+        "uniqueVisitors": 0,
+        "status": "Recorded"
+      },
+      {
+        "date": "2026-12-06",
+        "clones": 2,
+        "uniqueCloners": 1,
+        "views": 5,
+        "uniqueVisitors": 2,
+        "status": "Recorded"
       }
     ],
     "last5DaysTotalClones": 100,
-    "last5DaysTotalViews": 47,
-    "last5DaysSumUniqueCloners": 78,
-    "last5DaysSumUniqueVisitors": 4,
-    "last5DaysAvgUniqueClonersPerDay": 15.6,
-    "last5DaysAvgUniqueVisitorsPerDay": 0.8,
+    "last5DaysTotalViews": 5,
+    "last5DaysSumUniqueCloners": 71,
+    "last5DaysSumUniqueVisitors": 2,
+    "last5DaysAvgUniqueClonersPerDay": 14.2,
+    "last5DaysAvgUniqueVisitorsPerDay": 0.4,
     "previous5DaysDates": [
-      "2026-11-25",
-      "2026-11-26",
       "2026-11-27",
       "2026-11-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01"
     ],
-    "previous5DaysTotalClones": 137,
-    "previous5DaysTotalViews": 45,
-    "cloneDifference": -37,
-    "viewDifference": 2,
-    "cloneGrowthPercent": -27.0,
-    "viewGrowthPercent": 4.4,
-    "recordedCumulativeClones": 1253,
-    "recordedCumulativeViews": 423,
-    "recordedCumulativeUniqueCloners": 682,
-    "recordedCumulativeUniqueVisitors": 73,
+    "previous5DaysTotalClones": 116,
+    "previous5DaysTotalViews": 60,
+    "cloneDifference": -16,
+    "viewDifference": -55,
+    "cloneGrowthPercent": -13.8,
+    "viewGrowthPercent": -91.7,
+    "recordedCumulativeClones": 1286,
+    "recordedCumulativeViews": 428,
+    "recordedCumulativeUniqueCloners": 700,
+    "recordedCumulativeUniqueVisitors": 75,
     "collectionStartedAt": "2026-10-21T17:40:57.149807+00:00",
-    "lastSuccessfulUpdate": "2026-12-06T10:50:07.658264+00:00"
+    "lastSuccessfulUpdate": "2026-12-07T08:15:27.604621+00:00"
   },
   "forksCount": 1,
   "supporters": [
